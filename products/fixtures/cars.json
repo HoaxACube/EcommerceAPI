@@ -1,0 +1,262 @@
+[
+{
+  "model": "products.car",
+  "pk": 1,
+  "fields": {
+    "name": "Toyota Vios",
+    "brand": "Toyota",
+    "model": "Vios",
+    "year": 2024,
+    "price": "850000.00",
+    "description": "Reliable and fuel-efficient compact sedan.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 2,
+  "fields": {
+    "name": "Honda Civic",
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2023,
+    "price": "1350000.00",
+    "description": "Modern sedan with sporty styling.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 3,
+  "fields": {
+    "name": "Mitsubishi Mirage G4",
+    "brand": "Mitsubishi",
+    "model": "Mirage G4",
+    "year": 2024,
+    "price": "780000.00",
+    "description": "Affordable and economical family sedan.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 4,
+  "fields": {
+    "name": "Ford Ranger",
+    "brand": "Ford",
+    "model": "Ranger",
+    "year": 2024,
+    "price": "1450000.00",
+    "description": "Powerful pickup truck for work and adventure.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 5,
+  "fields": {
+    "name": "Toyota Fortuner",
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "year": 2023,
+    "price": "1850000.00",
+    "description": "Spacious SUV suitable for family trips.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 6,
+  "fields": {
+    "name": "Honda City",
+    "brand": "Honda",
+    "model": "City",
+    "year": 2024,
+    "price": "950000.00",
+    "description": "Comfortable and efficient compact sedan.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 7,
+  "fields": {
+    "name": "Suzuki Swift",
+    "brand": "Suzuki",
+    "model": "Swift",
+    "year": 2023,
+    "price": "850000.00",
+    "description": "Compact hatchback with excellent fuel economy.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 8,
+  "fields": {
+    "name": "Nissan Navara",
+    "brand": "Nissan",
+    "model": "Navara",
+    "year": 2024,
+    "price": "1650000.00",
+    "description": "Durable pickup truck with modern features.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 9,
+  "fields": {
+    "name": "Hyundai Tucson",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2023,
+    "price": "1750000.00",
+    "description": "Stylish SUV with a comfortable interior.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 10,
+  "fields": {
+    "name": "Toyota Corolla Altis",
+    "brand": "Toyota",
+    "model": "Corolla Altis",
+    "year": 2024,
+    "price": "1250000.00",
+    "description": "Reliable sedan with a refined design.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 11,
+  "fields": {
+    "name": "Mazda 3",
+    "brand": "Mazda",
+    "model": "Mazda 3",
+    "year": 2023,
+    "price": "1450000.00",
+    "description": "Premium compact car with sporty performance.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 12,
+  "fields": {
+    "name": "BMW 320i",
+    "brand": "BMW",
+    "model": "320i",
+    "year": 2022,
+    "price": "2800000.00",
+    "description": "Luxury sedan with excellent driving performance.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 13,
+  "fields": {
+    "name": "Mercedes-Benz C200",
+    "brand": "Mercedes-Benz",
+    "model": "C200",
+    "year": 2023,
+    "price": "3200000.00",
+    "description": "Luxury sedan with elegant styling.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 14,
+  "fields": {
+    "name": "Tesla Model 3",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2024,
+    "price": "2500000.00",
+    "description": "Fully electric sedan with modern technology.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 15,
+  "fields": {
+    "name": "Kia Sportage",
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2023,
+    "price": "1650000.00",
+    "description": "Modern SUV with spacious seating.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 16,
+  "fields": {
+    "name": "Isuzu D-Max",
+    "brand": "Isuzu",
+    "model": "D-Max",
+    "year": 2024,
+    "price": "1350000.00",
+    "description": "Reliable pickup truck with a strong diesel engine.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 17,
+  "fields": {
+    "name": "Toyota Hilux",
+    "brand": "Toyota",
+    "model": "Hilux",
+    "year": 2023,
+    "price": "1550000.00",
+    "description": "Durable pickup truck built for tough conditions.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 18,
+  "fields": {
+    "name": "Honda BR-V",
+    "brand": "Honda",
+    "model": "BR-V",
+    "year": 2024,
+    "price": "1250000.00",
+    "description": "Family-friendly SUV with three-row seating.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 19,
+  "fields": {
+    "name": "Mitsubishi Montero Sport",
+    "brand": "Mitsubishi",
+    "model": "Montero Sport",
+    "year": 2023,
+    "price": "1850000.00",
+    "description": "Powerful SUV designed for comfort and adventure.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.car",
+  "pk": 20,
+  "fields": {
+    "name": "Ford Mustang",
+    "brand": "Ford",
+    "model": "Mustang",
+    "year": 2022,
+    "price": "3500000.00",
+    "description": "Iconic sports car with powerful performance.",
+    "is_available": true
+  }
+}
+]
